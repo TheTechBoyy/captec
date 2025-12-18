@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://captec.com.ng/sitemap.xml
